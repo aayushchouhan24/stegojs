@@ -1,8 +1,25 @@
 {
   "name": "stegojs",
-  "version": "1.0.1",
-  "description": "Stego Js",
+  "version": "1.0.4",
+  "description": "Hide text inside an image or an audio file, and read it back, in the browser.",
   "main": "lib/Stego.js",
+  "unpkg": "dist/Stego.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aayushchouhan24/stegojs.git"
+  },
+  "homepage": "https://github.com/aayushchouhan24/stegojs#readme",
+  "keywords": [
+    "steganography",
+    "stego",
+    "lsb",
+    "image",
+    "audio",
+    "canvas",
+    "hide text",
+    "browser"
+  ],
+  "author": "Aayush Chouhan",
   "scripts": {
     "build": "webpack --mode production"
   },
