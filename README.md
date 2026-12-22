@@ -1,3 +1,9 @@
+# StegoJS
+
+Steganography in JavaScript. StegoJS hides a text message inside an image (or an audio file) by
+changing the lowest bits of its data, so the file looks and sounds the same. Anyone with StegoJS can
+read the message back out.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/aayushchouhan24/stegojs/master/docs/banner.png" alt="StegoJS: hide text inside an image or an audio file, and read it back" width="100%">
 </p>
@@ -7,12 +13,6 @@
   <img src="https://img.shields.io/badge/runs%20in-the%20browser-0ea5e9" alt="Runs in the browser">
   <img src="https://img.shields.io/badge/dependencies-0-4ade80" alt="No dependencies">
 </p>
-
-# StegoJS
-
-Steganography in JavaScript. StegoJS hides a text message inside an image (or an audio file) by
-changing the lowest bits of its data, so the file looks and sounds the same. Anyone with StegoJS can
-read the message back out.
 
 The web front end built on it is [Steganography Hub](https://github.com/aayushchouhan24/Steganography-Hub).
 

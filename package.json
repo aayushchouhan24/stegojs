@@ -1,6 +1,6 @@
 {
   "name": "stegojs",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Hide text inside an image or an audio file, and read it back, in the browser.",
   "main": "lib/Stego.js",
   "unpkg": "dist/Stego.js",
